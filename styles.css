@@ -1,0 +1,22 @@
+:root {
+    --primary-color: #2563eb;
+    --bg-dark: #0f172a;
+    --text-main: #f8fafc;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+body { background-color: var(--bg-dark); color: var(--text-main); }
+
+.navbar { display: flex; justify-content: space-between; padding: 1.5rem 5%; background-color: #0f172a; }
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a { color: var(--text-main); text-decoration: none; }
+
+.section { padding: 5rem 5%; text-align: center; }
+.hero { height: 60vh; display: flex; align-items: center; justify-content: center; }
+.hero h1 { font-size: 3rem; }
+.hero h2 { color: var(--primary-color); margin-bottom: 1rem; }
+
+.project-card { background-color: #1e293b; padding: 2rem; border-radius: 8px; margin: 2rem auto; max-width: 400px;}
+.tech-tags span { background-color: rgba(37, 99, 235, 0.1); color: #60a5fa; padding: 0.3rem 0.8rem; border-radius: 15px; }
