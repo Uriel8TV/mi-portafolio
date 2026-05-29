@@ -20,3 +20,70 @@ body { background-color: var(--bg-dark); color: var(--text-main); }
 
 .project-card { background-color: #1e293b; padding: 2rem; border-radius: 8px; margin: 2rem auto; max-width: 400px;}
 .tech-tags span { background-color: rgba(37, 99, 235, 0.1); color: #60a5fa; padding: 0.3rem 0.8rem; border-radius: 15px; }
+
+/* Estilos para la cuadrícula de proyectos */
+.projects-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 350px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.tech-stack {
+    display: flex;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.tech-stack li {
+    background-color: #f3f4f6;
+    color: #374151;
+    font-size: 0.85rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.project-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* Ajusta los colores de los botones según la paleta actual de tu portafolio */
+.btn-primary, .btn-secondary {
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #0f172a; /* Tono oscuro profesional */
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
